@@ -14,7 +14,7 @@ https://github.com/RuhulAminShuvo22/Legal--Ease-Client
 **Server Repository:**
 https://github.com/RuhulAminShuvo22/Legal-Ease-Server
 
----
+-----
 
 ## ✨ Features
 
